@@ -1,0 +1,69 @@
+{
+  "status": "success",
+  "results": [
+    {
+      "status": "success",
+      "filename": "homepage-reference.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxb6sqcanza/homepage-reference.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxb6sqcanza/homepage-reference.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxb6sqcanza/homepage-reference.png",
+      "requested_size": "1536x1024",
+      "size": "1536x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "hero-hotel-dusk.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfufacanwq/hero-hotel-dusk.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfufacanwq/hero-hotel-dusk.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfufacanwq/hero-hotel-dusk.png",
+      "requested_size": "1280x720",
+      "size": "1280x720",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "room-single.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfurycanza/room-single.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfurycanza/room-single.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfurycanza/room-single.png",
+      "requested_size": "1024x768",
+      "size": "1024x768",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "room-double.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfu6ycanyq/room-double.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfu6ycanyq/room-double.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfu6ycanyq/room-double.png",
+      "requested_size": "1024x768",
+      "size": "1024x768",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "room-family-suite.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfvmacanya/room-family-suite.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfvmacanya/room-family-suite.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfvmacanya/room-family-suite.png",
+      "requested_size": "1024x768",
+      "size": "1024x768",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "lobby-reception.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfvyycanxq/lobby-reception.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfvyycanxq/lobby-reception.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1703074/2026-12-26/5cxfvyycanxq/lobby-reception.png",
+      "requested_size": "1024x768",
+      "size": "1024x768",
+      "size_adjustments": []
+    }
+  ],
+  "success_count": 6,
+  "failed_count": 0,
+  "running_count": 0,
+  "message": "Generated 6/6 images total"
+}
